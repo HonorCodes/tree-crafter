@@ -141,5 +141,5 @@ godot --headless --path . --script res://tests/test_tree_crafter.gd
 ## License
 
 Mozilla Public License 2.0, see [LICENSE](LICENSE). Copyright (c) 2026 Trevor Forbes. The skeleton growth method is adapted from
-[ez-tree](https://github.com/dgreenheck/ez-tree) by Daniel Greenheck, also MIT; see
+[ez-tree](https://github.com/dgreenheck/ez-tree) by Daniel Greenheck, which is under the MIT licence; see
 [`tree-baker/THIRD_PARTY_NOTICES.md`](tree-baker/THIRD_PARTY_NOTICES.md).
