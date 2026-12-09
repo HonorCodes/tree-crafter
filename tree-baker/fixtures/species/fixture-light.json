@@ -1,0 +1,19 @@
+{
+  "habit": "excurrent",
+  "format_version": 1,
+  "id": "fixture-light",
+  "skeleton": {
+    "bough_count": 4,
+    "twigs_per_bough": 1,
+    "twig_extra_chance": 0.0
+  },
+  "canopy": {
+    "cluster_radius_min": 0.02,
+    "cluster_radius_max": 0.03,
+    "top_clusters": 1
+  },
+  "detail": {
+    "mesh": 0.5,
+    "cards": 0.1
+  }
+}

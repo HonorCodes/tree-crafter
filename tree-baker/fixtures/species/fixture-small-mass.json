@@ -1,0 +1,8 @@
+{
+  "habit": "excurrent",
+  "format_version": 1,
+  "id": "fixture-small-mass",
+  "canopy": {
+    "mass_ratio": 0.5
+  }
+}

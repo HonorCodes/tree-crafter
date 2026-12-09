@@ -1,0 +1,31 @@
+{
+  "habit": "excurrent",
+  "format_version": 1,
+  "id": "fixture-pine",
+  "default_height_m": 40.0,
+  "skeleton": {
+    "height_to_width": 12.5,
+    "trunk_taper": 0.9,
+    "bough_count": 14,
+    "bough_start": 0.22,
+    "bough_length_ratio": 0.22,
+    "bough_tilt_low_deg": 95.0,
+    "bough_tilt_high_deg": 60.0,
+    "twigs_per_bough": 2,
+    "twig_extra_chance": 0.0,
+    "bough_gnarl": 0.06
+  },
+  "flare": {
+    "amount": 0.3,
+    "lobe_amount": 0.3
+  },
+  "canopy": {
+    "cluster_radius_min": 0.06,
+    "cluster_radius_max": 0.09,
+    "top_clusters": 2
+  },
+  "roots": {
+    "main_count": 6,
+    "base_radius_ratio": 0.6
+  }
+}

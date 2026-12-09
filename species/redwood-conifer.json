@@ -1,0 +1,157 @@
+{
+  "format_version": 1,
+  "id": "redwood-conifer",
+  "habit": "excurrent",
+  "default_height_m": 150.0,
+  "trunks": 1,
+  "skeleton": {
+    "height_to_width": 11.6,
+    "trunk_taper": 0.78,
+    "trunk_taper_power": 1.35,
+    "trunk_gnarl": 0.03,
+    "trunk_sections": 46,
+    "bough_count": 16,
+    "bough_start": 0.18,
+    "bough_end": 0.92,
+    "bough_length_ratio": 0.25,
+    "bough_length_top": 0.24,
+    "bough_radius_ratio": 0.34,
+    "bough_tip_ratio": 0.26,
+    "bough_tilt_low_deg": 86.0,
+    "bough_tilt_high_deg": 38.0,
+    "bough_gnarl": 0.11,
+    "bough_up_pull": 0.06,
+    "bough_sections": 10,
+    "twigs_per_bough": 5,
+    "twig_extra_chance": 0.5,
+    "twig_start": 0.28,
+    "twig_end": 0.9,
+    "split_length_ratio": 0.44,
+    "twig_radius_ratio": 0.4,
+    "twig_tip_ratio": 0.3,
+    "twig_angle_deg": 56.0,
+    "twig_up_pull": 0.1,
+    "twig_gnarl": 0.13,
+    "twig_sections": 6,
+    "fusion_height": 0.1,
+    "stem_tilt_deg": 28.0
+  },
+  "flare": {
+    "amount": 0.04,
+    "height": 0.165,
+    "lobe_amount": 0.78,
+    "lobe_height": 0.165,
+    "lobe_sharpness": 2.6,
+    "flute_amount": 0.026,
+    "flute_count": 7,
+    "flute_height": 0.55,
+    "skirt": 1.65
+  },
+  "collar": {
+    "under": 1.65,
+    "top": 1.24,
+    "length": 1.35,
+    "swell": 0.3
+  },
+  "canopy": {
+    "cluster_radius_min": 0.075,
+    "cluster_radius_max": 0.115,
+    "squash": 0.56,
+    "mass_ratio": 0.94,
+    "mass_noise": 0.14,
+    "card_size_min": 0.32,
+    "card_size_max": 0.48,
+    "card_lift_min": 0.95,
+    "card_lift_max": 1.05,
+    "card_tilt_deg": 34.0,
+    "card_fringe": 0.12,
+    "top_clusters": 4,
+    "kit": {
+      "prototypes": 5,
+      "droop": 0.38,
+      "openness": 0.46,
+      "card_size": 1.14
+    },
+    "instance_density": 0.92,
+    "instance_radius_min": 0.022,
+    "instance_radius_max": 0.036,
+    "instance_scale_min": 0.78,
+    "instance_scale_max": 1.26,
+    "inward_falloff": 0.42
+  },
+  "bark": {
+    "texture_px": 2048,
+    "tile_m": 2.5
+  },
+  "detail": {
+    "mesh": 1.0,
+    "cards": 1.0
+  },
+  "morph": {
+    "allometric_flair": 0.52,
+    "self_prune": 1.0,
+    "vertical_wave": 0.65,
+    "weeping": 0.0,
+    "swamp_knees": 0.0,
+    "extra_tiers": 0.72,
+    "crown_arch": 0.9
+  },
+  "roots": {
+    "main_count": 5,
+    "base_radius_ratio": 0.5,
+    "body_root_length": 3.6,
+    "branch_reach_ratio": 1.38,
+    "buttress_height_ratio": 0.72,
+    "buried_share": 0.28,
+    "split_radius_ratio": 0.12,
+    "bury_radius_ratio": 0.03,
+    "arches": 0
+  },
+  "stamps": {
+    "plate_height_ratio": 0.05,
+    "plate_width_ratio": 0.62,
+    "trunk_height_ratio": 0.62,
+    "trunk_width_ratio": 4.8,
+    "shoulder_ratio": 0.55,
+    "ridge_ratio": 1.55,
+    "cover_m": 0.18
+  },
+  "palette": {
+    "bark": "bark_redwood",
+    "leaf": "leaf_conifer"
+  },
+  "stage_curve": [
+    {
+      "stage": "sapling",
+      "age": 0.12,
+      "height_scale": 0.2,
+      "slenderness": 1.5,
+      "bough_fraction": 0.6,
+      "gnarl_scale": 0.7
+    },
+    {
+      "stage": "young",
+      "age": 0.35,
+      "height_scale": 0.55,
+      "slenderness": 1.22,
+      "bough_fraction": 0.8,
+      "gnarl_scale": 0.85
+    },
+    {
+      "stage": "mature",
+      "age": 0.7,
+      "height_scale": 1.0,
+      "slenderness": 1.0,
+      "bough_fraction": 1.0,
+      "gnarl_scale": 1.0
+    },
+    {
+      "stage": "ancient",
+      "age": 1.0,
+      "height_scale": 1.12,
+      "slenderness": 0.88,
+      "bough_fraction": 1.2,
+      "gnarl_scale": 1.35
+    }
+  ]
+}

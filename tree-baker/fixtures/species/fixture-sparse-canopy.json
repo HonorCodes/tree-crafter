@@ -1,0 +1,9 @@
+{
+  "habit": "excurrent",
+  "format_version": 1,
+  "id": "fixture-sparse-canopy",
+  "detail": {
+    "mesh": 1.0,
+    "cards": 0.12
+  }
+}

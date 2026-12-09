@@ -1,0 +1,114 @@
+{
+  "format_version": 2,
+  "enforce": false,
+  "classes": [
+    {
+      "name": "bush",
+      "min_height_m": 0,
+      "body_lod0_triangles": 3000,
+      "roots_lod0_triangles": 0,
+      "detail": {
+        "trunk_radial": 6,
+        "bough_radial": 5,
+        "twig_radial": 4,
+        "weld_junctions": false,
+        "fillet_rings": 1,
+        "node_stride": 2,
+        "canopy_instances": 32,
+        "canopy_prototypes": 3,
+        "shadow_proxy_triangles": 0,
+        "lod2_mass_triangles": 240
+      }
+    },
+    {
+      "name": "small",
+      "min_height_m": 4,
+      "body_lod0_triangles": 6500,
+      "roots_lod0_triangles": 0,
+      "detail": {
+        "trunk_radial": 10,
+        "bough_radial": 6,
+        "twig_radial": 4,
+        "weld_junctions": false,
+        "fillet_rings": 1,
+        "node_stride": 2,
+        "canopy_instances": 90,
+        "canopy_prototypes": 3,
+        "shadow_proxy_triangles": 0,
+        "lod2_mass_triangles": 600
+      }
+    },
+    {
+      "name": "common",
+      "min_height_m": 15,
+      "body_lod0_triangles": 48000,
+      "roots_lod0_triangles": 8000,
+      "detail": {
+        "trunk_radial": 24,
+        "bough_radial": 8,
+        "twig_radial": 5,
+        "weld_junctions": true,
+        "fillet_rings": 2,
+        "node_stride": 1,
+        "canopy_instances": 600,
+        "canopy_prototypes": 4,
+        "shadow_proxy_triangles": 3600,
+        "lod2_mass_triangles": 1600
+      }
+    },
+    {
+      "name": "giant",
+      "min_height_m": 60,
+      "body_lod0_triangles": 96000,
+      "roots_lod0_triangles": 18000,
+      "detail": {
+        "trunk_radial": 48,
+        "bough_radial": 12,
+        "twig_radial": 7,
+        "weld_junctions": true,
+        "fillet_rings": 3,
+        "node_stride": 1,
+        "canopy_instances": 1650,
+        "canopy_prototypes": 4,
+        "shadow_proxy_triangles": 4800,
+        "lod2_mass_triangles": 2800
+      }
+    },
+    {
+      "name": "landmark",
+      "min_height_m": 150,
+      "body_lod0_triangles": 190000,
+      "roots_lod0_triangles": 40000,
+      "detail": {
+        "trunk_radial": 72,
+        "bough_radial": 16,
+        "twig_radial": 9,
+        "weld_junctions": true,
+        "fillet_rings": 4,
+        "node_stride": 1,
+        "canopy_instances": 4800,
+        "canopy_prototypes": 4,
+        "shadow_proxy_triangles": 7200,
+        "lod2_mass_triangles": 5600
+      }
+    },
+    {
+      "name": "colossus",
+      "min_height_m": 220,
+      "body_lod0_triangles": 480000,
+      "roots_lod0_triangles": 85000,
+      "detail": {
+        "trunk_radial": 88,
+        "bough_radial": 20,
+        "twig_radial": 10,
+        "weld_junctions": true,
+        "fillet_rings": 4,
+        "node_stride": 1,
+        "canopy_instances": 6800,
+        "canopy_prototypes": 4,
+        "shadow_proxy_triangles": 7800,
+        "lod2_mass_triangles": 7200
+      }
+    }
+  ]
+}

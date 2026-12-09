@@ -1,0 +1,19 @@
+# Godot
+.godot/
+/android/
+*.tmp
+*.translation
+
+# Rust
+target/
+**/*.rs.bk
+
+# Local baker builds
+/bin/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

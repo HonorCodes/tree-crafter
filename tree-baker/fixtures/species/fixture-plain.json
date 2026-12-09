@@ -1,0 +1,20 @@
+{
+  "habit": "excurrent",
+  "format_version": 1,
+  "id": "fixture-plain",
+  "skeleton": {
+    "trunk_gnarl": 0.0,
+    "bough_count": 2,
+    "twigs_per_bough": 0,
+    "twig_extra_chance": 0.0
+  },
+  "flare": {
+    "amount": 0.0,
+    "lobe_amount": 0.0,
+    "flute_amount": 0.0
+  },
+  "detail": {
+    "mesh": 1.0,
+    "cards": 0.1
+  }
+}

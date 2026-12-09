@@ -1,0 +1,181 @@
+{
+  "format_version": 1,
+  "id": "world-tree",
+  "habit": "spreading",
+  "default_height_m": 90.0,
+  "trunks": 1,
+  "spread": {
+    "first_limb_height": 0.16,
+    "crown_spread": 1.1,
+    "scaffold_count": 6,
+    "scaffold_radius_ratio": 0.46,
+    "crown_break": 0.46,
+    "leaders": 4,
+    "limbs_per_scaffold": 5,
+    "branchlets_per_limb": 5,
+    "split_levels_min": 1,
+    "split_levels_max": 2,
+    "limb_bend": 0.72,
+    "base_flare": 0.28,
+    "ridge_amount": 0.18,
+    "ridge_floor": 0.45,
+    "ridge_twist_deg": 22.0,
+    "ridge_toe": 1.15,
+    "buttress_groups": 5,
+    "burls": 2,
+    "knots": 0.35,
+    "merged_every": 0,
+    "fork_height": 0.1,
+    "merged_mass": 1.25
+  },
+  "skeleton": {
+    "height_to_width": 10.2,
+    "trunk_taper": 0.82,
+    "trunk_taper_power": 1.18,
+    "trunk_gnarl": 0.045,
+    "trunk_sections": 44,
+    "bough_count": 12,
+    "bough_start": 0.28,
+    "bough_end": 0.94,
+    "bough_length_ratio": 0.34,
+    "bough_length_top": 0.56,
+    "bough_radius_ratio": 0.54,
+    "bough_tip_ratio": 0.24,
+    "bough_tilt_low_deg": 81.0,
+    "bough_tilt_high_deg": 38.0,
+    "bough_gnarl": 0.15,
+    "bough_up_pull": 0.06,
+    "bough_sections": 12,
+    "twigs_per_bough": 6,
+    "twig_extra_chance": 0.7,
+    "twig_start": 0.28,
+    "twig_end": 0.96,
+    "split_length_ratio": 0.45,
+    "twig_radius_ratio": 0.52,
+    "twig_tip_ratio": 0.3,
+    "twig_angle_deg": 50.0,
+    "twig_up_pull": 0.22,
+    "twig_gnarl": 0.18,
+    "twig_sections": 7,
+    "fusion_height": 0.1,
+    "stem_tilt_deg": 30.0
+  },
+  "flare": {
+    "amount": 0.05,
+    "height": 0.17,
+    "lobe_amount": 1.22,
+    "lobe_height": 0.17,
+    "lobe_sharpness": 2.6,
+    "flute_amount": 0.03,
+    "flute_count": 9,
+    "flute_height": 0.45,
+    "skirt": 1.85
+  },
+  "collar": {
+    "under": 1.62,
+    "top": 1.25,
+    "length": 1.45,
+    "swell": 0.38
+  },
+  "canopy": {
+    "cluster_radius_min": 0.1,
+    "cluster_radius_max": 0.14,
+    "squash": 0.68,
+    "mass_ratio": 0.96,
+    "mass_noise": 0.16,
+    "card_size_min": 0.36,
+    "card_size_max": 0.52,
+    "card_lift_min": 1.0,
+    "card_lift_max": 1.08,
+    "card_tilt_deg": 38.0,
+    "card_fringe": 0.14,
+    "top_clusters": 4,
+    "kit": {
+      "prototypes": 6,
+      "droop": 0.26,
+      "openness": 0.44,
+      "card_size": 1.18
+    },
+    "instance_density": 0.96,
+    "instance_radius_min": 0.025,
+    "instance_radius_max": 0.04,
+    "instance_scale_min": 0.82,
+    "instance_scale_max": 1.28,
+    "inward_falloff": 0.22
+  },
+  "bark": {
+    "texture_px": 2048,
+    "tile_m": 3.0
+  },
+  "detail": {
+    "mesh": 1.0,
+    "cards": 1.0
+  },
+  "morph": {
+    "allometric_flair": 1.0,
+    "self_prune": 0.8,
+    "vertical_wave": 0.72,
+    "weeping": 0.0,
+    "swamp_knees": 0.0,
+    "extra_tiers": 1.0,
+    "crown_arch": 0.85
+  },
+  "roots": {
+    "main_count": 7,
+    "base_radius_ratio": 0.5,
+    "body_root_length": 4.2,
+    "branch_reach_ratio": 1.56,
+    "buttress_height_ratio": 0.92,
+    "buried_share": 0.18,
+    "split_radius_ratio": 0.1,
+    "bury_radius_ratio": 0.025,
+    "arches": 0
+  },
+  "stamps": {
+    "plate_height_ratio": 0.055,
+    "plate_width_ratio": 0.72,
+    "trunk_height_ratio": 0.65,
+    "trunk_width_ratio": 5.2,
+    "shoulder_ratio": 0.6,
+    "ridge_ratio": 1.65,
+    "cover_m": 0.22
+  },
+  "palette": {
+    "bark": "bark_world_tree",
+    "leaf": "leaf_world_tree"
+  },
+  "stage_curve": [
+    {
+      "stage": "sapling",
+      "age": 0.12,
+      "height_scale": 0.2,
+      "slenderness": 1.45,
+      "bough_fraction": 0.55,
+      "gnarl_scale": 0.75
+    },
+    {
+      "stage": "young",
+      "age": 0.35,
+      "height_scale": 0.55,
+      "slenderness": 1.18,
+      "bough_fraction": 0.78,
+      "gnarl_scale": 0.88
+    },
+    {
+      "stage": "mature",
+      "age": 0.7,
+      "height_scale": 1.0,
+      "slenderness": 1.0,
+      "bough_fraction": 1.0,
+      "gnarl_scale": 1.0
+    },
+    {
+      "stage": "ancient",
+      "age": 1.0,
+      "height_scale": 1.12,
+      "slenderness": 0.88,
+      "bough_fraction": 1.18,
+      "gnarl_scale": 1.35
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[package]
+name = "tree-baker"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+description = "Deterministic procedural tree baker: species JSON in, glTF bodies, canopy instances and ground stamps out"
+license = "MIT"
+publish = false
+
+[dependencies]

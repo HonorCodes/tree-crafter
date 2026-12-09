@@ -1,0 +1,24 @@
+{
+  "habit": "excurrent",
+  "format_version": 1,
+  "id": "fixture-bush",
+  "default_height_m": 2.5,
+  "skeleton": {
+    "bough_count": 5,
+    "bough_start": 0.25,
+    "bough_end": 0.8,
+    "bough_length_ratio": 0.35,
+    "bough_length_top": 0.8,
+    "bough_tilt_low_deg": 70.0,
+    "bough_tilt_high_deg": 35.0,
+    "twigs_per_bough": 0,
+    "twig_extra_chance": 0.0,
+    "trunk_sections": 6,
+    "bough_sections": 4
+  },
+  "canopy": {
+    "cluster_radius_min": 0.2,
+    "cluster_radius_max": 0.28,
+    "top_clusters": 2
+  }
+}
