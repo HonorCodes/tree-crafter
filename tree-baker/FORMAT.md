@@ -96,7 +96,7 @@ One file is one tile.
     {
       "id": "t0001",
       "species": "meadow-oak",
-      "blend": { "species": "meadow-shrub", "weight": 0.25 },
+      "blend": { "species": "weeping-willow", "weight": 0.25 },
       "stage": "mature",
       "height_m": 72,
       "variant": 0,

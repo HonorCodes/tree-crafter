@@ -6,7 +6,7 @@ and the plugin shows the result in a live 3D preview.
 
 ![World tree at 150 m in the Tree Crafter workspace](docs/images/editor-world-tree.png)
 
-The baker covers everything from a 1 m shrub to a 300 m giant. A species describes how a tree
+The baker covers everything up to a 300 m giant. A species describes how a tree
 grows, not a fixed mesh, so the same file gives you a sapling, a mature tree and an ancient one, and
 every seed gives a different variant. Output is deterministic: the same species, height, stage and
 seed always produce the same bytes.
@@ -90,10 +90,9 @@ command line.
 
 ## Presets
 
-`species/` has five species to start from:
+`species/` has four species to start from:
 
 - `meadow-oak`: a broad, low-branching oak
-- `meadow-shrub`: a 2.5 m shrub
 - `redwood-conifer`: a single-leader conifer that sheds its lower limbs as it grows
 - `weeping-willow`: hanging curtains of branchlets, a drooping canopy and knee roots
 - `world-tree`: a giant whose trunk widens and buttresses as it gets taller

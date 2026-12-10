@@ -116,7 +116,7 @@ func _test_non_lossy_species_loads(
 	baker_bin: String,
 	budget_file: String
 ) -> void:
-	for sp_name in ["world-tree.json", "redwood-conifer.json", "weeping-willow.json", "meadow-shrub.json"]:
+	for sp_name in ["world-tree.json", "redwood-conifer.json", "weeping-willow.json", "meadow-oak.json"]:
 		var full_path := species_dir.path_join(sp_name)
 		var loaded: bool = dock.open_species_path(full_path, false)
 		_check(loaded, "loaded %s into editor UI" % sp_name)
@@ -126,15 +126,15 @@ func _test_non_lossy_species_loads(
 	_check(is_equal_approx(float(dock.get_parameter("flare.flute_amount")), 0.026), "sub-centi float 0.026 preserved without slider quantization")
 	_check(is_equal_approx(float(dock.get_parameter("flare.height")), 0.165), "three-decimal float 0.165 preserved on load")
 
-	var shrub_orig := species_dir.path_join("meadow-shrub.json")
-	var shrub_saved := scratch.path_join("unmodified_shrub.json")
-	dock.open_species_path(shrub_orig, false)
-	_check(dock.save_species_as(shrub_saved), "saved unmodified meadow-shrub.json via addon")
+	var oak_orig := species_dir.path_join("meadow-oak.json")
+	var oak_saved := scratch.path_join("unmodified_oak.json")
+	dock.open_species_path(oak_orig, false)
+	_check(dock.save_species_as(oak_saved), "saved unmodified meadow-oak.json via addon")
 
-	var out_a := scratch.path_join("shrub_orig_bake")
-	var out_b := scratch.path_join("shrub_saved_bake")
-	_run_cli_body_bake(baker_bin, shrub_orig, budget_file, out_a, 3.0, 5)
-	_run_cli_body_bake(baker_bin, shrub_saved, budget_file, out_b, 3.0, 5)
+	var out_a := scratch.path_join("oak_orig_bake")
+	var out_b := scratch.path_join("oak_saved_bake")
+	_run_cli_body_bake(baker_bin, oak_orig, budget_file, out_a, 3.0, 5)
+	_run_cli_body_bake(baker_bin, oak_saved, budget_file, out_b, 3.0, 5)
 	for rel in ["body_lod0.glb", "body_lod1.glb", "body_lod2.glb", "body.json"]:
 		var bytes_a := FileAccess.get_file_as_bytes(out_a.path_join(rel))
 		var bytes_b := FileAccess.get_file_as_bytes(out_b.path_join(rel))
